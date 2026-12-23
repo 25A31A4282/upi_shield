@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+*.env
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Runtime database & user uploads
+data/upi_shield.db
+data/upi_shield.db-journal
+data/upi_shield.db-wal
+data/upi_shield.db-shm
+data/evidence/*
+!data/evidence/.gitkeep
+
+# Local ML artifacts & large datasets
+ml/saved_model/*.joblib
+!ml/saved_model/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
